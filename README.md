@@ -1,18 +1,22 @@
-# CS111AProject1
+# CS111AProject2
 
 # Data
 
-`train.txt` (4,000 messages) and `test.txt` (1,574 messages) together contain all 5,574 messages of the SMS Spam Collection. Each line is a label (`spam` or `ham`), a tab, and the message text. The files are UTF-8, so open them with `encoding="utf-8"`.
+This repository starts with no data. Your program downloads two books of your choice from Project Gutenberg, using the Gutendex API (https://gutendex.com, no API key needed), and saves each one in the `data` folder as `<book_id>.txt`, with the Project Gutenberg license text removed. The saved files are UTF-8, so open them with `encoding="utf-8"`.
 
-Both files have the same proportion of spam (13.4%). The collection contains some exact duplicate messages; all copies of a message are in the same file, so no test message appears in the training data.
+Download each book once. After that, your program should read the saved file instead of downloading again. Commit your two saved book files with your code.
 
 ## Source
 
-Tiago A. Almeida and José María Gómez Hidalgo, *SMS Spam Collection* [Dataset], UCI Machine Learning Repository, 2011, https://doi.org/10.24432/C5CC84. Licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+Project Gutenberg, (https://www.gutenberg.org)[https://www.gutenberg.org]. The books listed in the project description are in the public domain in the United States.
 
-Introduced in T. A. Almeida, J. M. Gómez Hidalgo, and A. Yamakami, "Contributions to the Study of SMS Spam Filtering: New Collection and Results," *Proceedings of the 11th ACM Symposium on Document Engineering*, 2011.
+Gutendex, https://gutendex.com: a JSON web API for Project Gutenberg's catalog.
 
-The messages are unchanged from the original collection; only the split into training and test files is new.
+# Files
+
+- `tiny_lm.py`: your code goes here.
+- `test_tiny_lm.py`: tests for your functions and classes. Run them with `pytest test_tiny_lm.py`. They do not use the internet.
+- `reflection.md`: your answers to the reflection questions.
 
 # Project Description
 
