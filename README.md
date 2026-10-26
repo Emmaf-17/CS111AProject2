@@ -8,7 +8,7 @@ Download each book once. After that, your program should read the saved file ins
 
 ## Source
 
-Project Gutenberg, (https://www.gutenberg.org)[https://www.gutenberg.org]. The books listed in the project description are in the public domain in the United States.
+Project Gutenberg, https://www.gutenberg.org. The books listed in the project description are in the public domain in the United States.
 
 Gutendex, https://gutendex.com: a JSON web API for Project Gutenberg's catalog.
 
