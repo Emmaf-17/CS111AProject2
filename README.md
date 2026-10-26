@@ -2,7 +2,7 @@
 
 # Data
 
-This repository starts with no data. Your program downloads two books of your choice from Project Gutenberg, using the Gutendex API (https://gutendex.com, no API key needed), and saves each one in the `data` folder as `<book_id>.txt`, with the Project Gutenberg license text removed. The saved files are UTF-8, so open them with `encoding="utf-8"`.
+This repository starts with no data. Your program downloads two books of your choice from Project Gutenberg, using the Gutendex API (https://gutendex.com, no API key needed), and saves each one in a `data` folder as `<book_id>.txt`, with the Project Gutenberg license text removed. The saved files are UTF-8, so open them with `encoding="utf-8"`.
 
 Download each book once. After that, your program should read the saved file instead of downloading again. Commit your two saved book files with your code.
 
