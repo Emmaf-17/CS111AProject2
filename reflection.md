@@ -6,5 +6,3 @@
 ## 2. Find the seam
 
 
-## 3. What did your models learn about "she" and "he"?
-
