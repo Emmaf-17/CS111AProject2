@@ -1,0 +1,27 @@
+Alice's Adventures in Wonderland Gutenberg ID: 11
+NGramModel(n=3, tokenizer=Word Tokenizer, contexts=27785)
+Top next tokens after 'with the tarts':
+   ',': 1
+Sample generated text:
+` Hold your tongue! ' added the Hatter, and, as there was no use in waiting by the little door was shut again, and did not venture to say it over) ` - - you advance twice - - ' ` Two lines! ' cried the Mouse
+
+NGramModel(n=6, tokenizer=Char Tokenizer, contexts=64234)
+Top next tokens after 'ide ri':
+   's': 1
+Sample generated text:
+ky all bright paw round, she trial cannot be read as it
+
+
+Frankenstein; or, The modern Prometheus Gutenberg ID: 84
+NGramModel(n=3, tokenizer=Word Tokenizer, contexts=76714)
+Top next tokens after 'were compassed round':
+   'by': 1
+Sample generated text:
+of him at present, as the slightest sound, such as no language can describe. This state of mind | betook myself to the mathematics, and the milk of one cow, which gave very little during the winter, when its masters could scarcely procure food to support it
+
+NGramModel(n=6, tokenizer=Char Tokenizer, contexts=128898)
+Top next tokens after 'ng pyr':
+   'a': 1
+Sample generated text:
+iar object for confirmed his 
+familiar interesting all t
